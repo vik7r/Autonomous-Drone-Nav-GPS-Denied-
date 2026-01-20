@@ -11,6 +11,4 @@ This repository provides a complete solution for integrating visual SLAM and VIO
 - Isaac ROS v3.2
 - RealSense firmware v5.13.0.50
 
-## Usage and Setup
 
-[Tutorial](https://bandofpv.github.io/docs/tutorials/robots/vslam)
